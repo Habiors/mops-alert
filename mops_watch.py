@@ -88,6 +88,9 @@ STATE_DIR = os.path.join(HERE, "state")
 STATE_MAX_AGE_DAYS = 7
 
 _SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+# Since ~2026-11-30 some mopsov.twse.com.tw nodes only offer TLS 1.2 with
+# static-RSA ciphers (AES256-GCM-SHA384), which OpenSSL 3 omits by default.
+_SSL_CONTEXT.set_ciphers("DEFAULT:AES256-GCM-SHA384:AES128-GCM-SHA256")
 
 LIVE_URL = "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1"
 
