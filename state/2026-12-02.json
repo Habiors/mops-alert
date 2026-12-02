@@ -1,9 +1,168 @@
 {
-  "charles": [],
-  "eric": [],
-  "ian": [],
-  "jyun": [],
+  "charles": [
+    [
+      "3081",
+      "聯亞",
+      "本公司受邀參加高盛證券Asia Tech Tour會議",
+      "115/12/02",
+      {
+        "company_id": "3081",
+        "seq_no": "1",
+        "skey": "3081202612021",
+        "spoke_date": "20261202",
+        "spoke_time": "142411",
+        "typek": "otc"
+      }
+    ]
+  ],
+  "eric": [
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON ELECTRONICS COMPANY LIMITED 公告現金股利除息基準日",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "4",
+        "skey": "2301202611244",
+        "spoke_date": "20261202",
+        "spoke_time": "152622",
+        "typek": "sii"
+      }
+    ],
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON CHINA HOLDING CO. LTD. 公告董事會決議發放股利",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "1",
+        "skey": "2301202611241",
+        "spoke_date": "20261202",
+        "spoke_time": "152506",
+        "typek": "sii"
+      }
+    ],
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON ELECTRONICS COMPANY LIMITED 公告董事會決議發放股利",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "2",
+        "skey": "2301202611242",
+        "spoke_date": "20261202",
+        "spoke_time": "152307",
+        "typek": "sii"
+      }
+    ],
+    [
+      "3324",
+      "雙鴻",
+      "本公司受邀參加 Nomura Investment Forum Tokyo 2026",
+      "115/12/02",
+      {
+        "company_id": "3324",
+        "seq_no": "1",
+        "skey": "3324202612021",
+        "spoke_date": "20261202",
+        "spoke_time": "144821",
+        "typek": "otc"
+      }
+    ]
+  ],
+  "ian": [
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON ELECTRONICS COMPANY LIMITED 公告現金股利除息基準日",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "4",
+        "skey": "2301202611244",
+        "spoke_date": "20261202",
+        "spoke_time": "152622",
+        "typek": "sii"
+      }
+    ],
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON CHINA HOLDING CO. LTD. 公告董事會決議發放股利",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "1",
+        "skey": "2301202611241",
+        "spoke_date": "20261202",
+        "spoke_time": "152506",
+        "typek": "sii"
+      }
+    ],
+    [
+      "2301",
+      "光寶科",
+      "本公司代子公司LITE-ON ELECTRONICS COMPANY LIMITED 公告董事會決議發放股利",
+      "115/12/02",
+      {
+        "company_id": "2301",
+        "seq_no": "2",
+        "skey": "2301202611242",
+        "spoke_date": "20261202",
+        "spoke_time": "152307",
+        "typek": "sii"
+      }
+    ],
+    [
+      "2327",
+      "國巨*",
+      "本公司受邀參加由凱基證券舉辦之\"2026年第四季凱基證券投資論壇\"",
+      "115/12/02",
+      {
+        "company_id": "2327",
+        "seq_no": "1",
+        "skey": "2327202612021",
+        "spoke_date": "20261202",
+        "spoke_time": "142320",
+        "typek": "sii"
+      }
+    ]
+  ],
+  "jyun": [
+    [
+      "3081",
+      "聯亞",
+      "本公司受邀參加高盛證券Asia Tech Tour會議",
+      "115/12/02",
+      {
+        "company_id": "3081",
+        "seq_no": "1",
+        "skey": "3081202612021",
+        "spoke_date": "20261202",
+        "spoke_time": "142411",
+        "typek": "otc"
+      }
+    ]
+  ],
   "leo": [],
-  "nick": [],
+  "nick": [
+    [
+      "7795",
+      "長廣",
+      "代重要子公司日本Nikko-Materials Co., Ltd.公告自地委建廠房總預算增加案",
+      "115/12/02",
+      {
+        "company_id": "7795",
+        "seq_no": "1",
+        "skey": "7795202612021",
+        "spoke_date": "20261202",
+        "spoke_time": "150849",
+        "typek": "sii"
+      }
+    ]
+  ],
   "ryan": []
 }
