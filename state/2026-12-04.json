@@ -1,0 +1,39 @@
+{
+  "charles": [],
+  "eric": [],
+  "ian": [],
+  "jyun": [
+    [
+      "3711",
+      "日月光投控",
+      "代子公司ASE Singapore Pte. Ltd.公告 取得Tokyo Electron Limited供營業用之機器設備",
+      "115/12/04",
+      {
+        "company_id": "3711",
+        "seq_no": "1",
+        "skey": "3711202612041",
+        "spoke_date": "20261204",
+        "spoke_time": "133635",
+        "typek": "sii"
+      }
+    ]
+  ],
+  "leo": [],
+  "nick": [
+    [
+      "3711",
+      "日月光投控",
+      "代子公司ASE Singapore Pte. Ltd.公告 取得Tokyo Electron Limited供營業用之機器設備",
+      "115/12/04",
+      {
+        "company_id": "3711",
+        "seq_no": "1",
+        "skey": "3711202612041",
+        "spoke_date": "20261204",
+        "spoke_time": "133635",
+        "typek": "sii"
+      }
+    ]
+  ],
+  "ryan": []
+}
