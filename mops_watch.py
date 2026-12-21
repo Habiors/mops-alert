@@ -250,12 +250,17 @@ PEOPLE = {
         "tickers": {
             "2357": "華碩", "2376": "技嘉", "6669": "緯穎",
             "1215": "卜蜂", "1477": "聚陽", "1476": "儒鴻",
+            "2317": "鴻海", "2382": "廣達", "3231": "緯創", "8210": "勤誠",
+            "7711": "永擎", "3693": "營邦", "5284": "jpp-KY",
+            "2006": "東鋼", "6446": "藥華藥",
         },
         # 2026-11-17: Leo added as the seventh person, same day as MergeRobot
         # (LeoRobot). His list will grow; keep it in sync with MergeRobot's
         # daily_digest_instructions.md Step 4.
         # 2026-11-18: synced against MergeRobot's split into 電子 (2357/2376/
         # 6669) and 傳產 (1215/1477/1476) - added 6669 緯穎, 1477 聚陽, 1476 儒鴻.
+        # 2026-12-21: synced with MergeRobot - added 電子 2317/2382/3231/8210/
+        # 7711/3693/5284 and 傳產 2006/6446 (15 tickers).
     },
 }
 
