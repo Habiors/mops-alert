@@ -625,6 +625,20 @@
         "spoke_time": "140536",
         "typek": "otc"
       }
+    ],
+    [
+      "3715",
+      "定穎投控",
+      "代子公司Dynamic Electronics Co., Ltd.(Seychelles) 公告該董事會決議發放現金股利",
+      "115/12/31",
+      {
+        "company_id": "3715",
+        "seq_no": "1",
+        "skey": "3715202612311",
+        "spoke_date": "20261231",
+        "spoke_time": "224032",
+        "typek": "sii"
+      }
     ]
   ],
   "ryan": [
